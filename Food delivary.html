@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Delivery Landing Page</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+}
+
+/* Navigation */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ff5722;
+    padding:15px 50px;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Hero Section */
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:50px;
+    background:#fff3e0;
+}
+
+.hero-text h1{
+    font-size:45px;
+    color:#333;
+}
+
+.hero-text p{
+    margin:20px 0;
+    font-size:18px;
+    color:#555;
+}
+
+.btn{
+    background:#ff5722;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+}
+
+.btn:hover{
+    background:#e64a19;
+}
+
+.hero img{
+    width:400px;
+    border-radius:15px;
+}
+
+/* Food Section */
+
+.food{
+    padding:40px;
+}
+
+.food h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#333;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.card p{
+    color:#777;
+    margin-bottom:10px;
+}
+
+.card button{
+    margin-bottom:20px;
+    padding:10px 20px;
+    background:#ff5722;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.card button:hover{
+    background:#e64a19;
+}
+
+/* Footer */
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Navigation -->
+
+<nav>
+<div class="logo">🍔 FoodExpress</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Menu</a></li>
+<li><a href="#">Offers</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Delicious Food Delivered To Your Door</h1>
+
+<p>
+Order your favourite meals anytime, anywhere.
+Fresh, Fast & Affordable.
+</p>
+
+<a href="#" class="btn">Order Now</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800" alt="Pizza">
+
+</section>
+
+<!-- Food Cards -->
+
+<section class="food">
+
+<h2>Popular Dishes</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="">
+<h3>Burger</h3>
+<p>$8.99</p>
+<button>Order</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="">
+<h3>Salad</h3>
+<p>$6.99</p>
+<button>Order</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="">
+<h3>Pizza</h3>
+<p>$12.99</p>
+<button>Order</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500" alt="">
+<h3>Cheese Burger</h3>
+<p>$10.99</p>
+<button>Order</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 FoodExpress | Fast Delivery | Fresh Food</p>
+
+</footer>
+
+</body>
+</html>
